@@ -1,8 +1,3 @@
-###Authentication
-
-	
-<br>
-
 
 ####Grabbing the jsonwebtoken library
 
@@ -27,8 +22,6 @@ Send a `POST` request to `http://localhost/api/users` with the following params:
 **Now we have a user named chris with login info in our database**
 
 <br>
-
-============
 
 ###Authenticating a User & Giving them a Token
 
