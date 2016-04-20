@@ -1,5 +1,3 @@
-#Angular
-
 ###Concepts
 ####Data-Binding
 One true source of data
