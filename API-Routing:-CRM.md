@@ -1,6 +1,3 @@
-###API Routing: CRM
-
-
 ###CRUD methods on 'User' model
 
 Method| CRUD Equivalent
