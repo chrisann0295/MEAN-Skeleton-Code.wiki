@@ -139,7 +139,3 @@ A shortcut to call the Express Router and to define multiple actions on a single
 * Use route middleware to process requests
 * Use route middleware to validate params using `<routerName>.param()`
 * Use app.route() as a shortcut to the Router to define multiple requests on a route
-
-
-
-![](http://i.imgur.com/dxa4X4D.png)
